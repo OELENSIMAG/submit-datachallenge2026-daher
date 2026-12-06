@@ -1,0 +1,62 @@
+{
+  "efc_per_step": 1.0,
+  "row_key": [
+    "cell_id",
+    "point_index"
+  ],
+  "metadata": [
+    "cell_id",
+    "domain_id",
+    "point_index"
+  ],
+  "features": [
+    "EFC",
+    "age_days",
+    "v_mean",
+    "v_std",
+    "i_mean",
+    "i_std",
+    "i_rms",
+    "t_mean",
+    "t_min",
+    "t_max",
+    "t_delta",
+    "soc_mean",
+    "soc_std",
+    "soc_delta",
+    "rest_fraction",
+    "charge_Ah",
+    "discharge_Ah",
+    "max_rest_hours",
+    "duration_hours",
+    "delta_EFC",
+    "high_soc_hours_cumulative",
+    "hot_hours_cumulative",
+    "cold_hours_cumulative",
+    "high_c_rate_hours_cumulative",
+    "has_cu",
+    "soh_last_cu",
+    "EFC_last_cu"
+  ],
+  "target": {
+    "column": "soh_pct",
+    "unit": "%",
+    "definition": "SoH PCHIP à l'EFC de fin du résumé fusionné.",
+    "present_in": [
+      "train.parquet",
+      "test.parquet"
+    ]
+  },
+  "point_index": "Index dans la série fusionnée avant filtrage PCHIP.",
+  "has_cu": "Un CU est accessible à la fin du résumé.",
+  "soh_last_cu": "SoH en pourcentage de ce CU, vide avant le premier CU.",
+  "EFC_last_cu": "EFC du même CU, vide avant le premier CU.",
+  "public_files": [
+    "train.parquet"
+  ],
+  "server_only_files": [
+    "test.parquet",
+    "cell_split_audit_server_only.csv",
+    "cell_id_key_server_only.txt"
+  ]
+}

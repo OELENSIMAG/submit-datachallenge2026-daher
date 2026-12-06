@@ -1,0 +1,20 @@
+# Environnements virtuels
+.venv/
+.venv-app/
+venv/
+ENV/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Données brutes volumineuses des organisateurs (non versionnées)
+train.parquet
+test.parquet
+experiments/
+
+# Fichiers temporaires d'évaluation et OS
+.DS_Store
+*.log
+evaluation_runs/
